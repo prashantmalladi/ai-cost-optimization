@@ -10,4 +10,4 @@ Topics: request/response semantic caching, prompt caching & input architecture, 
 Topics: frugalgpt methodology, model routing frameworks, routeLLM implementation, preference based routing, deterministic vector routing, multi model orchestration, ensuring quality while cutting costs with evals
 
 **Week 4: Agentic Workflow Optimization and Advanced Topics**  
-Topics: multi-agent loops, mitigating runaway loops, state cleansing, semantic convergence, strict caps, advanced pruning and planning, local AI / on-prem / cloud 
+Topics: multi-agent loops, mitigating runaway loops, state cleansing, semantic convergence, strict caps, advanced pruning and planning, local AI / on-prem / cloud. 
